@@ -1,0 +1,233 @@
+{
+  "throughput": {
+    "SVM": {
+      "paper": 94.0952380952381,
+      "uniform": 94.73809523809524,
+      "cv_uniform": 94.97619047619048,
+      "cv_paper": 94.55357142857143,
+      "best_params": {
+        "C": "1000",
+        "gamma": "0.01"
+      },
+      "at_grid_edge": {
+        "C": true,
+        "gamma": false
+      },
+      "n_candidates": 25
+    },
+    "DT": {
+      "paper": 93.73809523809524,
+      "uniform": 92.92857142857143,
+      "cv_uniform": 93.64880952380953,
+      "cv_paper": 93.39285714285714,
+      "best_params": {
+        "max_depth": "8",
+        "min_samples_leaf": "10"
+      },
+      "at_grid_edge": {
+        "max_depth": false,
+        "min_samples_leaf": false
+      },
+      "n_candidates": 35
+    },
+    "RF": {
+      "paper": 93.73809523809524,
+      "uniform": 93.85714285714286,
+      "cv_uniform": 94.34523809523809,
+      "cv_paper": 94.31547619047618,
+      "best_params": {
+        "n_estimators": "500",
+        "max_features": "1"
+      },
+      "at_grid_edge": {
+        "n_estimators": true,
+        "max_features": true
+      },
+      "n_candidates": 12
+    },
+    "ANN": {
+      "paper": 94.5,
+      "uniform": 94.30952380952381,
+      "cv_uniform": 95.04761904761907,
+      "cv_paper": 94.67261904761905,
+      "best_params": {
+        "hidden": "(64, 64, 32)",
+        "alpha": "0.0003"
+      },
+      "at_grid_edge": {
+        "hidden": true,
+        "alpha": false
+      },
+      "n_candidates": 24
+    },
+    "KNN": {
+      "paper": 92.23809523809524,
+      "uniform": 92.54761904761905,
+      "cv_uniform": 93.01190476190477,
+      "cv_paper": 92.61904761904762,
+      "best_params": {
+        "k": "31",
+        "weights": "distance"
+      },
+      "at_grid_edge": {
+        "k": false,
+        "weights": true
+      },
+      "n_candidates": 16
+    }
+  },
+  "collision": {
+    "SVM": {
+      "paper": 92.64285714285714,
+      "uniform": 92.71428571428572,
+      "cv_uniform": 93.2202380952381,
+      "cv_paper": 93.17261904761904,
+      "best_params": {
+        "C": "100",
+        "gamma": "0.1"
+      },
+      "at_grid_edge": {
+        "C": false,
+        "gamma": false
+      },
+      "n_candidates": 25
+    },
+    "DT": {
+      "paper": 92.14285714285714,
+      "uniform": 92.04761904761905,
+      "cv_uniform": 92.79761904761905,
+      "cv_paper": 92.63095238095238,
+      "best_params": {
+        "max_depth": "6",
+        "min_samples_leaf": "1"
+      },
+      "at_grid_edge": {
+        "max_depth": false,
+        "min_samples_leaf": true
+      },
+      "n_candidates": 35
+    },
+    "RF": {
+      "paper": 92.64285714285714,
+      "uniform": 92.47619047619048,
+      "cv_uniform": 93.30357142857143,
+      "cv_paper": 93.23809523809524,
+      "best_params": {
+        "n_estimators": "500",
+        "max_features": "0.5"
+      },
+      "at_grid_edge": {
+        "n_estimators": true,
+        "max_features": false
+      },
+      "n_candidates": 12
+    },
+    "ANN": {
+      "paper": 92.57142857142857,
+      "uniform": 92.92857142857143,
+      "cv_uniform": 93.61309523809524,
+      "cv_paper": 93.2440476190476,
+      "best_params": {
+        "hidden": "(128,)",
+        "alpha": "0.01"
+      },
+      "at_grid_edge": {
+        "hidden": false,
+        "alpha": true
+      },
+      "n_candidates": 24
+    },
+    "KNN": {
+      "paper": 88.14285714285714,
+      "uniform": 89.59523809523809,
+      "cv_uniform": 91.29166666666667,
+      "cv_paper": 90.22023809523809,
+      "best_params": {
+        "k": "31",
+        "weights": "distance"
+      },
+      "at_grid_edge": {
+        "k": false,
+        "weights": true
+      },
+      "n_candidates": 16
+    }
+  },
+  "packet_loss": {
+    "SVM": {
+      "paper": 95.04761904761905,
+      "uniform": 95.26190476190476,
+      "cv_uniform": 94.89880952380952,
+      "cv_paper": 94.69642857142857,
+      "best_params": {
+        "C": "1000",
+        "gamma": "0.01"
+      },
+      "at_grid_edge": {
+        "C": true,
+        "gamma": false
+      },
+      "n_candidates": 25
+    },
+    "DT": {
+      "paper": 92.64285714285714,
+      "uniform": 93.26190476190476,
+      "cv_uniform": 93.0,
+      "cv_paper": 92.35119047619047,
+      "best_params": {
+        "max_depth": "10",
+        "min_samples_leaf": "10"
+      },
+      "at_grid_edge": {
+        "max_depth": false,
+        "min_samples_leaf": false
+      },
+      "n_candidates": 35
+    },
+    "RF": {
+      "paper": 94.9047619047619,
+      "uniform": 94.97619047619048,
+      "cv_uniform": 94.42261904761905,
+      "cv_paper": 94.19047619047619,
+      "best_params": {
+        "n_estimators": "250",
+        "max_features": "0.5"
+      },
+      "at_grid_edge": {
+        "n_estimators": false,
+        "max_features": false
+      },
+      "n_candidates": 12
+    },
+    "ANN": {
+      "paper": 95.47619047619048,
+      "uniform": 96.28571428571429,
+      "cv_uniform": 95.20238095238096,
+      "cv_paper": 94.91666666666666,
+      "best_params": {
+        "hidden": "(128, 64)",
+        "alpha": "0.01"
+      },
+      "at_grid_edge": {
+        "hidden": false,
+        "alpha": true
+      },
+      "n_candidates": 24
+    },
+    "KNN": {
+      "paper": 94.0,
+      "uniform": 94.19047619047619,
+      "cv_uniform": 94.38690476190476,
+      "cv_paper": 94.01785714285714,
+      "best_params": {
+        "k": "31",
+        "weights": "distance"
+      },
+      "at_grid_edge": {
+        "k": false,
+        "weights": true
+      },
+      "n_candidates": 16
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "throughput": {
+    "SVM": {
+      "C": 1000,
+      "gamma": 0.01
+    },
+    "DT": {
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    },
+    "RF": {
+      "n_estimators": 500,
+      "max_features": 1
+    },
+    "ANN": {
+      "hidden": [
+        64,
+        64,
+        32
+      ],
+      "alpha": 0.0003
+    },
+    "KNN": {
+      "k": 31,
+      "weights": "distance"
+    }
+  },
+  "collision": {
+    "SVM": {
+      "C": 100,
+      "gamma": 0.1
+    },
+    "DT": {
+      "max_depth": 6,
+      "min_samples_leaf": 1
+    },
+    "RF": {
+      "n_estimators": 500,
+      "max_features": 0.5
+    },
+    "ANN": {
+      "hidden": [
+        128
+      ],
+      "alpha": 0.01
+    },
+    "KNN": {
+      "k": 31,
+      "weights": "distance"
+    }
+  },
+  "packet_loss": {
+    "SVM": {
+      "C": 1000,
+      "gamma": 0.01
+    },
+    "DT": {
+      "max_depth": 10,
+      "min_samples_leaf": 10
+    },
+    "RF": {
+      "n_estimators": 250,
+      "max_features": 0.5
+    },
+    "ANN": {
+      "hidden": [
+        128,
+        64
+      ],
+      "alpha": 0.01
+    },
+    "KNN": {
+      "k": 31,
+      "weights": "distance"
+    }
+  }
+}
